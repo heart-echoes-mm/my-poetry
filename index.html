@@ -1,0 +1,200 @@
+html 
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of the Heart | နှလုံးသားပဲ့တင်သံ</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;1,600&family=Noto+Sans+JP:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+        :root {
+            --bg: #080808;
+            --card: #121212;
+            --gold: #d4af37;
+            --text: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Noto Sans Myanmar', sans-serif;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        header {
+            height: 50vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        h1 { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--gold); margin: 0; }
+
+        .container { max-width: 850px; margin: -40px auto 100px; padding: 20px; }
+
+        .poem-card {
+            background: var(--card);
+            border-radius: 15px;
+            margin-bottom: 50px;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .poem-img { width: 100%; height: 300px; object-fit: cover; opacity: 0.8; }
+
+        .poem-content { padding: 40px; }
+
+        .my { font-size: 1.25rem; color: #fff; margin-bottom: 15px; white-space: pre-line; }
+        .en { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--gold); font-style: italic; margin-bottom: 10px; }
+        .jp { font-family: 'Noto Sans JP', sans-serif; font-size: 0.9rem; color: #888; border-top: 1px solid #222; padding-top: 15px; }
+
+        footer { text-align: center; padding: 50px; opacity: 0.5; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header data-aos="fade">
+    <h1>ECHOES OF THE HEART</h1>
+    <p>မြတ်နိုးရသူထံသို့ စီးဆင်းသွားသော စာသားများ</p>
+</header>
+
+<div class="container">
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1518199266791-139932529910?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကျော့ရှင်းလှပလွန်းတဲ့ မင်းရဲ့အပြုံးလေးတစ်ပွင့်ဟာ တစ်နေ့တာ ကြုံဆုံခဲ့တဲ့ ဘဝရဲ့ ခါးသီးသော အဖြစ်ပျက်များကို မေ့ဖျောက်သွားစေတဲ့ ဘုရားကပေးတဲ့ ဆုလာဒ်တစ်ခုပါပဲကွာ။</div>
+            <div class="en">"Your graceful smile is a divine blessing, a gift that makes me forget all the bitter moments of my day."</div>
+            <div class="jp">あなたの美しい笑顔は、一日の苦い出来事を忘れさせてくれる、神様からの贈り物です。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကိုယ်တို့တွေဝေးသွားခဲ့ကြတယ်ဆိုပေမဲ့ မင့်ရဲ့ဖြစ်တည်မှုကအစ မင့်ရဲ့ပုံရိပ်လေးများအဆုံး ဒီလူသားရဲ့ နှလုံးသားမှာ စွဲကျန်နေဆဲပဲ။</div>
+            <div class="en">"Though we have drifted apart, your existence and every memory of you remain etched in my heart."</div>
+            <div class="jp">離れ離れになっても、あなたの存在も面影も、私の心に深く刻まれています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1516589174184-c68526514b4c?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">သွေဖယ်သွားသောလက်ဖဝါးတစ်စုံအား ကြင်နာစွာနမ်းရှိုက်ခွင့်ကို တမ်းတမိနေဆဲ။</div>
+            <div class="en">"I still long for the chance to gently kiss those palms that have slipped away from mine."</div>
+            <div class="jp">離れてしまったその手に、もう一度優しくキスをすることを今でも願っています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1470252649358-96949c93ac6d?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ပျံဝဲသွားသော ကျေးငှက်များကိုမြင်တိုင်း လွင့်ပြယ်သွားသော အငွေ့သက်များအား တမ်းတမိတဲ့ ဒီအခိုက်တန့်လေးက ကိုယ့်ရဲ့ မနက်ဖန်တိုင်းကို ဝေဝါးသွားစေတယ်။</div>
+            <div class="en">"Watching the birds fly away, I yearn for your fading scent; this moment blurs every tomorrow of mine."</div>
+            <div class="jp">飛び去る鳥を見るたび、消えゆくあなたの香りを思い出し、私の明日はぼやけてしまいます。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကိုယ်မှာတော့ အတိတ်က မင်းပေးသွားတဲ့ ဝေဒနာတွေများ သက်သာမလားဆိုတဲ့ စိတ်နဲ့ သံစဉ်တွေကို ညည်းဆိုလိုက် လောကကြီးကို အော်ဆဲလိုက်နဲ့ပေါ့။</div>
+            <div class="en">"Hoping to soothe the pain you left behind, I hum melodies and curse the world in despair."</div>
+            <div class="jp">あなたが残した痛みを和らげたくて、鼻歌を歌ったり、世界を呪ったりしています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1510156930065-9830f3055447?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">မင်းထားသွားတဲ့ အချိန်တည်းက ဖက်ကြမ်းတစ်လိပ်ကို လက်ကြားချိတ်လို့ ဘာကြောင့် ဒီလောက်ထိ ဝေးသွားရလဲဆိုတာ စဉ်းစားရင်း အတိတ်ထဲမှာ တဝဲလည်လည်ပေါ့။</div>
+            <div class="en">"Since the moment you left, with a cigarette between my fingers, I wander lost in the reasons why we became so distant."</div>
+            <div class="jp">あなたがいなくなってから、指にタバコを挟み、なぜこれほど遠くなったのかを考えながら過去を彷徨っています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1534067783941-51c9c23eafd3?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">တိတ်ဆိတ်တဲ့ နေရာလေးတစ်ခုမှာ သံစဉ်တွေကို ညည်းဆိုရင်း တီးတိုးစွာ ရေရွတ်လိုက်မိတယ်... အော် တကယ်လို့များ ကိုယ်တို့နှစ်ဦး မဝေးခဲ့ကြရင်။</div>
+            <div class="en">"Humming tunes in a quiet place, I whisper to myself... oh, if only we had never parted."</div>
+            <div class="jp">静かな場所で歌いながら、独り言をつぶやきます。「もし、私たちが離ればなれにならなかったら」。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1516101922849-2bf0be616449?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">အစတည်းက ကိုယ်တို့တွေ ဝေးရမယ်ဆိုတာကို ကြိုသိခဲ့ရရင် မင်းကိုမချစ်ခဲ့ပါဘူးလို့ ပြောချင်ပေမဲ့ ကိုယ်ပြောမထွက်ဘူး အချစ်ရယ်။</div>
+            <div class="en">"I'd want to say I wouldn't have loved you if I knew we'd part, but I can't bring myself to say it, my love."</div>
+            <div class="jp">別れると知っていたなら愛さなかったと言いたいけれど、そんなこと口が裂けても言えません。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">မင်းနဲ့ဆုံတွေ့ခွင့်ရခဲ့တဲ့ ဒီခဏတာမှာ ကိုယ်တို့ပုံဖော်ခဲ့ကြတဲ့ ကမ္ဘာလေးနဲ့ အနာဂတ်အိမ်မက်တွေကို တစ်ဘဝစာအဖြစ် နှလုံးသားမှာ သိမ်းဆည်းထားပြီးသားပါ။</div>
+            <div class="en">"In the brief time we shared, I have stored our little world and future dreams in my heart for a lifetime."</div>
+            <div class="jp">共にした短い時間の中で、私たちの世界と未来の夢を、一生分この心に刻み込みました。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1518199266791-139932529910?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ဟန်ဆောင်မှုကင်းတဲ့ မင်းရဲ့အပြုံးလေးကြောင့် ဖြူစင်တဲ့ ကိုယ့်နှလုံးသားမှာ ကာလာရောင်စုံ စွန်းထင်းသွားခဲ့ပြီ။</div>
+            <div class="en">"Because of your sincere smile, my pure heart has been stained with a kaleidoscope of colors."</div>
+            <div class="jp">あなたの偽りのない笑顔のせいで、私の真っ白な心は色とりどりに染まってしまいました。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">မဖြစ်နိုင်သူကိုမှ စွဲလန်းမိတဲ့ ကိုယ့်နှလုံးသားလေးလည်း နာကျင်လှပါပြီ။ ဒါကြောင့် မင်းကိုထားခဲ့မှရတော့မယ်။</div>
+            <div class="en">"My heart aches from longing for someone impossible. Perhaps it's time I leave you behind."</div>
+            <div class="jp">叶わぬ人を想う心はもう限界です。だから、あなたを置いていかなければなりません。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ရေစက်ပါလို့ ဆုံခွင့်ရပေမဲ့ အတိတ်ကံမကောင်းလို့ နောက်ထပ်တဖန် အဝေးမှာနေရပြန်တယ်။ ဒီတစ်ကြိမ်တော့ ကိုယ့်နှလုံးသားရဲ့ ပဲ့တင်သံတွေကို မင်းလေးကြားနိုင်ပါစေ။</div>
+            <div class="en">"Destiny brought us together, but fate drove us apart. This time, I pray you can hear the echoes of my heart."</div>
+            <div class="jp">縁があって出会えたけれど、運命でまた遠くなってしまった。今度こそ、私の心の響きが届きますように。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">တော်ပါတော့ကွာ... ကိုယ့်နှလုံးသားလေးလည်း မင်းရဲ့ချစ်စရာကောင်းတဲ့ အပြုအမူတွေအောက်မှာ အကြိမ်ကြိမ် ပြိုလဲနေရပြီ။</div>
+            <div class="en">"Enough is enough... my heart keeps collapsing under the weight of your charming ways."</div>
+            <div class="jp">もういいよ... あなたの愛らしい仕草に、私の心は何度も何度も崩れ落ちてしまうんだ。</div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Echoes of the Heart | All 13 Poems Included</p>
+</footer>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>AOS.init({ duration: 1000, once: true });</script>
+
+</body>
+</html>
