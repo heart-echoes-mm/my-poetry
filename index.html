@@ -1,4 +1,3 @@
-html 
 <!DOCTYPE html>
 <html lang="my">
 <head>
@@ -11,10 +10,11 @@ html
 
     <style>
         :root {
-            --bg: #080808;
-            --card: #121212;
+            --bg: #050505;
+            --card: #0f0f0f;
             --gold: #d4af37;
-            --text: #e0e0e0;
+            --text: #e5e5e5;
+            --accent: #8e735b;
         }
 
         body {
@@ -23,42 +23,60 @@ html
             font-family: 'Noto Sans Myanmar', sans-serif;
             margin: 0;
             line-height: 1.8;
+            scroll-behavior: smooth;
         }
 
         header {
-            height: 50vh;
+            height: 60vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?q=80&w=1920&auto=format&fit=crop');
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1478720568477-152d9b164e26?q=80&w=1920');
             background-size: cover;
             background-position: center;
             text-align: center;
         }
 
-        h1 { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--gold); margin: 0; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; color: var(--gold); margin: 0; letter-spacing: 3px; }
 
-        .container { max-width: 850px; margin: -40px auto 100px; padding: 20px; }
+        .container { max-width: 800px; margin: -60px auto 100px; padding: 20px; }
 
         .poem-card {
             background: var(--card);
-            border-radius: 15px;
-            margin-bottom: 50px;
+            border-radius: 12px;
+            margin-bottom: 70px;
             overflow: hidden;
-            border: 1px solid rgba(212, 175, 55, 0.1);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.7);
         }
 
-        .poem-img { width: 100%; height: 300px; object-fit: cover; opacity: 0.8; }
+        .poem-img { width: 100%; height: 450px; object-fit: cover; filter: grayscale(30%); transition: 0.5s; }
+        .poem-card:hover .poem-img { filter: grayscale(0%); transform: scale(1.02); }
 
-        .poem-content { padding: 40px; }
+        .poem-content { padding: 45px; }
 
-        .my { font-size: 1.25rem; color: #fff; margin-bottom: 15px; white-space: pre-line; }
-        .en { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--gold); font-style: italic; margin-bottom: 10px; }
-        .jp { font-family: 'Noto Sans JP', sans-serif; font-size: 0.9rem; color: #888; border-top: 1px solid #222; padding-top: 15px; }
+        .my { font-size: 1.3rem; color: #ffffff; margin-bottom: 20px; line-height: 2; white-space: pre-line; }
+        .en { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--gold); font-style: italic; margin-bottom: 12px; border-left: 2px solid var(--accent); padding-left: 15px; }
+        .jp { font-family: 'Noto Sans JP', sans-serif; font-size: 0.95rem; color: #999; padding-top: 15px; }
 
-        footer { text-align: center; padding: 50px; opacity: 0.5; font-size: 0.8rem; }
+        .counter-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: #000;
+            border-top: 1px solid #222;
+        }
+
+        .counter-box {
+            display: inline-block;
+            padding: 20px;
+            border: 1px solid var(--gold);
+            border-radius: 10px;
+        }
+
+        .counter-text { font-size: 0.8rem; color: var(--gold); letter-spacing: 3px; margin-bottom: 10px; text-transform: uppercase; }
+
+        footer { text-align: center; padding: 30px; opacity: 0.4; font-size: 0.75rem; }
     </style>
 </head>
 <body>
@@ -71,7 +89,7 @@ html
 <div class="container">
 
     <div class="poem-card" data-aos="fade-up">
-        <img src="https://images.unsplash.com/photo-1518199266791-139932529910?w=800" class="poem-img">
+        <img src="https://images.unsplash.com/photo-1516589174184-c68526514b4c?w=800" class="poem-img">
         <div class="poem-content">
             <div class="my">ကျော့ရှင်းလှပလွန်းတဲ့ မင်းရဲ့အပြုံးလေးတစ်ပွင့်ဟာ တစ်နေ့တာ ကြုံဆုံခဲ့တဲ့ ဘဝရဲ့ ခါးသီးသော အဖြစ်ပျက်များကို မေ့ဖျောက်သွားစေတဲ့ ဘုရားကပေးတဲ့ ဆုလာဒ်တစ်ခုပါပဲကွာ။</div>
             <div class="en">"Your graceful smile is a divine blessing, a gift that makes me forget all the bitter moments of my day."</div>
@@ -80,16 +98,16 @@ html
     </div>
 
     <div class="poem-card" data-aos="fade-up">
-        <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800" class="poem-img">
+        <img src="https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">ကိုယ်တို့တွေဝေးသွားခဲ့ကြတယ်ဆိုပေမဲ့ မင့်ရဲ့ဖြစ်တည်မှုကအစ မင့်ရဲ့ပုံရိပ်လေးများအဆုံး ဒီလူသားရဲ့ နှလုံးသားမှာ စွဲကျန်နေဆဲပဲ။</div>
+            <div class="my">ကိုယ်တို့တွေဝေးသွားခဲ့ကြတယ်ဆိုပေမဲ့ မင့်ရဲ့ဖြစ်တည်မှုကအစ မင့်ရဲ့ပုံရိပ်လေးများအဆုံး ဒီလူသားရဲ့ နှလုံးသားမှာ စွဲကျန်နေဆဲပဲ အချစ်ရဲ့။</div>
             <div class="en">"Though we have drifted apart, your existence and every memory of you remain etched in my heart."</div>
             <div class="jp">離れ離れになっても、あなたの存在も面影も、私の心に深く刻まれています。</div>
         </div>
     </div>
 
     <div class="poem-card" data-aos="fade-up">
-        <img src="https://images.unsplash.com/photo-1516589174184-c68526514b4c?w=800" class="poem-img">
+        <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800" class="poem-img">
         <div class="poem-content">
             <div class="my">သွေဖယ်သွားသောလက်ဖဝါးတစ်စုံအား ကြင်နာစွာနမ်းရှိုက်ခွင့်ကို တမ်းတမိနေဆဲ။</div>
             <div class="en">"I still long for the chance to gently kiss those palms that have slipped away from mine."</div>
@@ -100,16 +118,16 @@ html
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1470252649358-96949c93ac6d?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">ပျံဝဲသွားသော ကျေးငှက်များကိုမြင်တိုင်း လွင့်ပြယ်သွားသော အငွေ့သက်များအား တမ်းတမိတဲ့ ဒီအခိုက်တန့်လေးက ကိုယ့်ရဲ့ မနက်ဖန်တိုင်းကို ဝေဝါးသွားစေတယ်။</div>
-            <div class="en">"Watching the birds fly away, I yearn for your fading scent; this moment blurs every tomorrow of mine."</div>
-            <div class="jp">飛び去る鳥を見るたび、消えゆくあなたの香りを思い出し、私の明日はぼやけてしまいます。</div>
+            <div class="my">ပျံဝဲသွားသော ကျေးငှက်များကိုမြင်တိုင်း လွင့်ပြယ်သွားသော အငွေ့သက်များအား တမ်းတမိတဲ့ ဒီအခိုက်တန့်လေးက ကိုယ့်ရဲ့ မနက်ဖန်တိုင်းကို ဝေဝါးသွားစေတယ်။ မင်းလေးသိနိုင်ပါ့မလား။</div>
+            <div class="en">"Watching the birds fly away, I yearn for your fading scent; this moment blurs every tomorrow of mine. I wonder if you know."</div>
+            <div class="jp">飛び去る鳥を見るたび、消えゆくあなたの香りを思い出し、私の明日はぼやけてしまいます。あなたは気づいているでしょうか。</div>
         </div>
     </div>
 
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">ကိုယ်မှာတော့ အတိတ်က မင်းပေးသွားတဲ့ ဝေဒနာတွေများ သက်သာမလားဆိုတဲ့ စိတ်နဲ့ သံစဉ်တွေကို ညည်းဆိုလိုက် လောကကြီးကို အော်ဆဲလိုက်နဲ့ပေါ့။</div>
+            <div class="my">ကိုယ်မှာတော့ အတိတ်က မင်းပေးသွားတဲ့ ဝေဒနာတွေများ သက်သာမလားဆိုတဲ့ စိတ်နဲ့ သံစဉ်တွေကို ညည်းဆိုလိုက်၊ လောကကြီးကို အော်ဆဲလိုက်နဲ့ပေါ့။</div>
             <div class="en">"Hoping to soothe the pain you left behind, I hum melodies and curse the world in despair."</div>
             <div class="jp">あなたが残した痛みを和らげたくて、鼻歌を歌ったり、世界を呪ったりしています。</div>
         </div>
@@ -118,9 +136,9 @@ html
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1510156930065-9830f3055447?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">မင်းထားသွားတဲ့ အချိန်တည်းက ဖက်ကြမ်းတစ်လိပ်ကို လက်ကြားချိတ်လို့ ဘာကြောင့် ဒီလောက်ထိ ဝေးသွားရလဲဆိုတာ စဉ်းစားရင်း အတိတ်ထဲမှာ တဝဲလည်လည်ပေါ့။</div>
-            <div class="en">"Since the moment you left, with a cigarette between my fingers, I wander lost in the reasons why we became so distant."</div>
-            <div class="jp">あなたがいなくなってから、指にタバコを挟み、なぜこれほど遠くなったのかを考えながら過去を彷徨っています。</div>
+            <div class="my">မင်းကမသိနိုင်ပေမဲ့ ကိုယ့်မှာတော့ မင်းထားသွားတဲ့ အချိန်တည်းက ဖက်ကြမ်းတစ်လိပ်ကို လက်ကြားချိတ်လို့ ဘာကြောင့် ဒီလောက်ထိ ဝေးသွားရလဲဆိုတာ စဉ်းစားရင်း အတိတ်ထဲမှာ တဝဲလည်လည်ပေါ့။</div>
+            <div class="en">"You might not know, but since you left, I wander lost in the past with a cigarette between my fingers, wondering why we became so distant."</div>
+            <div class="jp">あなたは知らないでしょうが、あなたがいなくなってから、指にタバコを挟み、なぜこれほど遠くなったのかを考えながら過去を彷徨っています。</div>
         </div>
     </div>
 
@@ -138,33 +156,33 @@ html
         <div class="poem-content">
             <div class="my">အစတည်းက ကိုယ်တို့တွေ ဝေးရမယ်ဆိုတာကို ကြိုသိခဲ့ရရင် မင်းကိုမချစ်ခဲ့ပါဘူးလို့ ပြောချင်ပေမဲ့ ကိုယ်ပြောမထွက်ဘူး အချစ်ရယ်။</div>
             <div class="en">"I'd want to say I wouldn't have loved you if I knew we'd part, but I can't bring myself to say it, my love."</div>
-            <div class="jp">別れると知っていたなら愛さなかったと言いたいけれど、そんなこと口が裂けても言えません。</div>
+            <div class="jp">最初から別れる運命だと知っていたなら愛さなかったと言いたいけれど、どうしてもそんな言葉は言えません。</div>
         </div>
     </div>
 
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">မင်းနဲ့ဆုံတွေ့ခွင့်ရခဲ့တဲ့ ဒီခဏတာမှာ ကိုယ်တို့ပုံဖော်ခဲ့ကြတဲ့ ကမ္ဘာလေးနဲ့ အနာဂတ်အိမ်မက်တွေကို တစ်ဘဝစာအဖြစ် နှလုံးသားမှာ သိမ်းဆည်းထားပြီးသားပါ။</div>
-            <div class="en">"In the brief time we shared, I have stored our little world and future dreams in my heart for a lifetime."</div>
-            <div class="jp">共にした短い時間の中で、私たちの世界と未来の夢を、一生分この心に刻み込みました。</div>
+            <div class="my">မင်းနဲ့ဆုံတွေ့ခွင့်ရခဲ့တဲ့ ဒီခဏတာမှာ ကိုယ်တို့ပုံဖော်ခဲ့ကြတဲ့ ကမ္ဘာလေးနဲ့ အနာဂတ်အိမ်မက်တွေကို တစ်ဘဝစာအဖြစ် နှလုံးသားမှာ သိမ်းဆည်းထားပြီးသားပါ။ အခုလို ဆုံတွေ့ခွင့်ပေးခဲ့တဲ့ ကံကြမ္မာနဲ့ ဘုရားသခင်ကိုလည်း ကျေးဇူးတင်တယ်။</div>
+            <div class="en">"I've stored our little world and future dreams in my heart for a lifetime. I'm grateful to fate and God for letting our paths cross."</div>
+            <div class="jp">共にした短い時間の中で、私たちの世界と未来の夢を、一生分この心に刻みました。出会わせてくれた運命と神様に感謝します。</div>
         </div>
     </div>
 
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1518199266791-139932529910?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">ဟန်ဆောင်မှုကင်းတဲ့ မင်းရဲ့အပြုံးလေးကြောင့် ဖြူစင်တဲ့ ကိုယ့်နှလုံးသားမှာ ကာလာရောင်စုံ စွန်းထင်းသွားခဲ့ပြီ။</div>
-            <div class="en">"Because of your sincere smile, my pure heart has been stained with a kaleidoscope of colors."</div>
-            <div class="jp">あなたの偽りのない笑顔のせいで、私の真っ白な心は色とりどりに染まってしまいました。</div>
+            <div class="my">ဟန်ဆောင်မှုကင်းတဲ့ မင်းရဲ့အပြုံးလေးကြောင့် ဖြူစင်တဲ့ ကိုယ့်နှလုံးသားမှာ ကာလာရောင်စုံ စွန်းထင်းသွားခဲ့ပြီ။ ကဲပြော... ဒါကို ဘယ်လိုတာဝန်ယူပေးမလဲ။</div>
+            <div class="en">"Your sincere smile has stained my pure heart with many colors. Tell me, how will you take responsibility for this?"</div>
+            <div class="jp">あなたの偽りのない笑顔のせいで、私の純粋な心は色鮮やかに染まってしまいました。どう責任をとってくれるのですか？</div>
         </div>
     </div>
 
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">မဖြစ်နိုင်သူကိုမှ စွဲလန်းမိတဲ့ ကိုယ့်နှလုံးသားလေးလည်း နာကျင်လှပါပြီ။ ဒါကြောင့် မင်းကိုထားခဲ့မှရတော့မယ်။</div>
-            <div class="en">"My heart aches from longing for someone impossible. Perhaps it's time I leave you behind."</div>
+            <div class="my">မဖြစ်နိုင်သူကိုမှ စွဲလန်းမိတဲ့ ကိုယ့်နှလုံးသားလေးလည်း နာကျင်လှပါပြီ။ ဒါကြောင့် မင်းကိုထားခဲ့မှရတော့မယ် သဲရယ်။</div>
+            <div class="en">"My heart aches from longing for someone impossible. Perhaps it's time I leave you behind, my dear."</div>
             <div class="jp">叶わぬ人を想う心はもう限界です。だから、あなたを置いていかなければなりません。</div>
         </div>
     </div>
@@ -172,9 +190,9 @@ html
     <div class="poem-card" data-aos="fade-up">
         <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?w=800" class="poem-img">
         <div class="poem-content">
-            <div class="my">ရေစက်ပါလို့ ဆုံခွင့်ရပေမဲ့ အတိတ်ကံမကောင်းလို့ နောက်ထပ်တဖန် အဝေးမှာနေရပြန်တယ်။ ဒီတစ်ကြိမ်တော့ ကိုယ့်နှလုံးသားရဲ့ ပဲ့တင်သံတွေကို မင်းလေးကြားနိုင်ပါစေ။</div>
-            <div class="en">"Destiny brought us together, but fate drove us apart. This time, I pray you can hear the echoes of my heart."</div>
-            <div class="jp">縁があって出会えたけれど、運命でまた遠くなってしまった。今度こそ、私の心の響きが届きますように。</div>
+            <div class="my">ရေစက်ပါလို့ ဆုံခွင့်ရပေမဲ့ အတိတ်ကံမကောင်းလို့ နောက်ထပ်တဖန် အဝေးမှာနေရပြန်တယ်။ ဒီတစ်ကြိမ်တော့ ကိုယ့်နှလုံးသားရဲ့ ပဲ့တင်သံတွေကို မင်းလေးကြားနိုင်ပါစေလို့ ကိုယ်ဆုတောင်းပေးပါတယ်။</div>
+            <div class="en">"Destiny brought us together, but fate drove us apart again. This time, I pray you can hear the echoes of my heart."</div>
+            <div class="jp">縁があって出会えたけれど、運命でまた遠くなってしまった。今度こそ、私の心の響きがあなたに届きますように。</div>
         </div>
     </div>
 
@@ -187,14 +205,176 @@ html
         </div>
     </div>
 
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">အပေါ်ယံတွေများတဲ့ လောကကြီးမှာ မင်းမို့လို့ချစ်တာပါဆိုတဲ့ စစ်မှန်တဲ့နှောင်ကြိုးလေးတစ်မျှင်ကိုတော့ တောင်းတမိတာ အမှန်ပါ။</div>
+            <div class="en">"In this superficial world, I truly long for a sincere bond, simply because it is you that I love."</div>
+            <div class="jp">見せかけばかりの世界で、あなただからこそ愛しているという、本物の絆を求めています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">အချစ်မရှိတဲ့အရပ်မှာ ဘယ်လိုလူကများ ရှင်သန်နိုင်မှာလဲကွာ။</div>
+            <div class="en">"In a place without love, what kind of person could possibly survive?"</div>
+            <div class="jp">愛のない場所で、一体どんな人間が生き残れるというのだろう。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">အဝေးတစ်နေရာမှ သူမကို ချစ်ခဲ့မိပါသည်။ သို့သော် မမျှော်လင့်တော့ပါ။ ဒီတိုင်းပဲ ချစ်နေခွင့်ရရင်ပဲ ကိုယ်ကျေနပ်ပါပြီ။</div>
+            <div class="en">"I loved her from afar. I expect nothing more; just being allowed to love her is enough for me."</div>
+            <div class="jp">遠くから彼女を愛していました。それ以上は望みません。ただ愛することを許されるだけで、私は幸せです。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1518199266791-139932529910?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကြည့်ပါဦးဗျာ... သူစိတ်ဆိုးတဲ့ အမူအရာလေးက အသည်းမာတဲ့ တောကကိုရင်လေးတောင် အချစ်ဆိုတဲ့ သမုဒယဝဲဂယက်မှာ မင်းနဲ့အတူ လက်ပစ်ကူးခတ်ချင်တယ်တဲ့လေ။</div>
+            <div class="en">"Look at her pouting face; even a heart of stone would want to swim across the ocean of love just to be with her."</div>
+            <div class="jp">彼女の怒った顔を見てください。冷たい心さえも、愛の渦の中であなたと一緒に泳ぎたいと思わせるほどです。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1534067783941-51c9c23eafd3?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ခန်းနားထည်ဝါစွာ တောက်ပနေသော သနပ်ခါးလေးနဲ့ ကျနော့ရဲ့ မဟာဆန်သူလေး။</div>
+            <div class="en">"My noble lady, glowing elegantly with the traditional scent of Thanakha."</div>
+            <div class="jp">タナカをまとい、気高く美しく輝く私の大切な人。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကြည့်ပါဦးဗျာ... ကျနော့ပန်းလေး ပျော်ရွှင်နေတာ။</div>
+            <div class="en">"Just look at how beautifully my flower is blooming in happiness."</div>
+            <div class="jp">見てください、私の花がどれほど幸せそうに咲いているかを。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">တိုက်ဆိုင်မှုတွေ ရှိနေသရွေ့တော့ မေ့ဖျောက်လို့မရတဲ့ အတိတ်ကို ပြန်တွေးရင်း လွမ်းမောရဦးမယ်။</div>
+            <div class="en">"As long as there are coincidences, I will continue to yearn while thinking back on the unforgettable past."</div>
+            <div class="jp">偶然が重なる限り、忘れられない過去を思い出しながら、私は恋焦がれ続けるでしょう。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1494145904049-0dca59b4bbad?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">တနေ့နေ့တော့ သူပြန်လာမှာပါဆိုတဲ့ စိတ်နဲ့ ကိုယ့်ကိုကိုယ် အခုချိန်ထိ ညာနေမိတုန်းပဲ။</div>
+            <div class="en">"I am still lying to myself, holding onto the hope that one day you will return."</div>
+            <div class="jp">いつかあなたが戻ってくると信じて、今でも自分に嘘をつき続けています。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1510156930065-9830f3055447?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ရေစက်ကုန်လို့ ဝေးသွားခဲ့ရပေမယ့် မင်းရဲ့ဖြစ်တည်မှုကအစ ပုံရိပ်လေးကအဆုံး ခုချိန်ထိ ဒီနှလုံးသားက ပြန်မြင်ယောင်နေတုန်းပဲ အချစ်ရဲ့။</div>
+            <div class="en">"Fate ran out and we parted, but from your existence to your last image, my heart still sees you clearly, my love."</div>
+            <div class="jp">縁が尽きて離ればなれになったけれど、あなたの存在も面影も、今でもこの心にはっきりと浮かんでいます。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကိုယ့်ရဲ့ယောက်ျားမာနတွေကို ခဝါချလို့ မင်းရှေ့မှာ အကြိမ်ကြိမ်ဒူးထောက်ခဲ့တာဟာ မင်းကိုချစ်တဲ့စိတ် တစ်ခုတည်းကြောင့်ပါ။ ဒါကို ဈေးပေါတယ်လို့ မထင်လိုက်ပါနဲ့။</div>
+            <div class="en">"I knelt before you many times, casting aside my pride only out of love. Please don't think my love is cheap; I sacrificed everything for you."</div>
+            <div class="jp">プライドを捨てて何度も膝をついたのは、ただあなたを愛しているからです。それを安い愛だと思わないでください。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1516101922849-2bf0be616449?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">လူတိုင်းမှာတော့ အတ္တကိုယ်စီရှိကြပါတယ်။ ဒါပေမဲ့ အဲ့ဒီအရာတွေကို လူတစ်ယောက်အတွက်နဲ့ အချိန်မရွေး စွန့်လွှတ်နိုင်တယ်ဆိုရင် သေချာပါပြီ... သူ အဲ့ဒီတစ်ယောက်ကို စွဲလန်းနေပြီဆိုတာ။</div>
+            <div class="en">"Everyone has an ego, but if someone can cast it aside at any time for another person, it's certain they are deeply obsessed with them."</div>
+            <div class="jp">誰にでもエゴはありますが、一人の人のためにそれをいつでも捨てられるなら、その人を深く想っているに違いありません。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">တစ်ခါတလေတော့လည်း အလင်းတွေထက် အမှောင်ထဲမှာ ပိုပြီးလုံခြုံတယ်လို့ ခံစားရတယ်။</div>
+            <div class="en">"Sometimes, I feel safer in the darkness than I do in the light."</div>
+            <div class="jp">時々、光の中にいるよりも、暗闇の中にいる方が安全だと感じることがあります。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">သန်းခေါင်ယံမှာ မိုးစက်များကိုအဖော်ပြုရင်း လောကကြီးတစ်ခုလုံး တောက်ပနေတာတောင် ကိုယ့်ကမ္ဘာမှာ အမှောင်ထုတွေ ဖုံးလွှမ်းနေတုန်းပဲ အချစ်ရဲ့။</div>
+            <div class="en">"Accompanying the raindrops at midnight, even as the world shines, my universe remains shrouded in darkness."</div>
+            <div class="jp">真夜中の雨音と共に、世界が輝いていても、私の世界は暗闇に包まれたままです。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">လှပတဲ့ပန်းလေးတွေမှာ ဆူးရှိသလို ချစ်ခြင်းမေတ္တာရဲ့ အစွန်းတစ်ဖက်မှာလည်း ပူလောင်မှုတွေရှိနေတတ်လို့ ချစ်မိပြီဆို သတိလေးထားပါ။</div>
+            <div class="en">"Like beautiful flowers have thorns, love has its burning edge. Be careful when you choose to love."</div>
+            <div class="jp">美しい花に棘があるように、愛の裏側には苦しみがあります。人を愛するときは気をつけてください。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ဆူးမှန်းသိရက်နဲ့ ခူးဆွတ်ဖို့ ကြိုးစားခဲ့ဖူးသလို နာကျင်ရမှန်းသိရက်နဲ့လည်း ဖက်တွယ်ခဲ့ဖူးပြီ။</div>
+            <div class="en">"I tried to pluck the flower knowing its thorns, just as I held on tightly knowing it would only bring pain."</div>
+            <div class="jp">棘があると知りながら花を摘もうとし、痛みを知りながらも強く抱きしめてしまいました。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">ကိုယ့်ကို မချစ်နိုင်တဲ့လူကိုမှ မေတ္တာတွေပိုခဲ့မိလို့ ညညဆို တစ်ယောက်ထဲ နာကျင်စွာနဲ့ တိတ်တဆိတ် ငိုကြွေးတတ်ခဲ့ပြီ။</div>
+            <div class="en">"Since I gave my love to someone who couldn't love me back, I've learned to cry silently in pain every night."</div>
+            <div class="jp">私を愛してくれない人を愛してしまったから、毎晩一人で静かに泣くことを覚えてしまいました。</div>
+        </div>
+    </div>
+
+    <div class="poem-card" data-aos="fade-up">
+        <img src="https://images.unsplash.com/photo-1534067783941-51c9c23eafd3?w=800" class="poem-img">
+        <div class="poem-content">
+            <div class="my">မင်းပေးခဲ့တဲ့ အမှတ်တရတွေက အခုတော့ ငါ့အတွက် အသက်ရှူရခက်စေတဲ့ အဆိပ်ငွေ့တွေ ဖြစ်နေပြီ။</div>
+            <div class="en">"The memories you gave me have now become toxic fumes that make it hard for me to breathe."</div>
+            <div class="jp">あなたがくれた思い出は、今では息をすることさえ苦しくさせる毒のようになってしまいました。</div>
+        </div>
+    </div>
+
+</div>
+
+<div class="counter-section">
+    <div class="counter-box">
+        <div class="counter-text">Total Visitors</div>
+        <img src="https://profile-counter.glitch.me/heart-echoes-mm/count.svg" alt="Visitor Counter">
+    </div>
 </div>
 
 <footer>
-    <p>&copy; 2026 Echoes of the Heart | All 13 Poems Included</p>
+    <p>&copy; 2026 ECHOES OF THE HEART | ALL 30 POEMS PRESERVED</p>
 </footer>
 
 <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-<script>AOS.init({ duration: 1000, once: true });</script>
+<script>
+    AOS.init({ duration: 1200, once: true });
+</script>
 
 </body>
 </html>
